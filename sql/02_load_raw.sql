@@ -1,3 +1,4 @@
+USE DATABASE DEMO;
 USE SCHEMA SKYPOINTS;
 -- Upload first (SnowSQL):  PUT file://data/members_20240115.txt @LANDING/members/;
 --                          PUT file://data/redemptions_20240115.json @LANDING/redemptions/;

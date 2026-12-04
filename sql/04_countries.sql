@@ -1,3 +1,4 @@
+USE DATABASE DEMO;
 USE SCHEMA SKYPOINTS;
 
 -- Latest record wins. Recomputed from members in unapplied batches only; MERGE is idempotent.

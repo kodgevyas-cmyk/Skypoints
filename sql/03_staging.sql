@@ -1,3 +1,4 @@
+USE DATABASE DEMO;
 USE SCHEMA SKYPOINTS;
 
 -- Only files not yet processed.

@@ -1,3 +1,4 @@
+USE DATABASE DEMO;
 USE SCHEMA SKYPOINTS;
 -- Each row is one check; failures = 0 means pass.
 SELECT 'mandatory fields null' AS check_name, COUNT(*) AS failures FROM STG_MEMBER
