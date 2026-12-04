@@ -18,7 +18,7 @@ JSON: RAW_REDEMPTION (VARIANT) -> REDEMPTION (one row per txn_id). Bad rows go t
 
 ## Scale (billions of rows per day)
 - COPY INTO many 100-250 MB compressed files; Snowpipe if files arrive continuously.
-- Process only the current batch; never rescan RAW history.
+- Target: process only the current batch (today STG filters RAW by unprocessed file name; use a Stream next).
 - Cluster large tables by date / member_id only after checking query profiles.
 - Size the warehouse for the batch and auto-suspend it.
 - One shared MEMBER_CURRENT drives country tables, so a move deletes the old row.
