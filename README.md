@@ -19,7 +19,7 @@ as of the transaction date would need an SCD2 history table.
 See [docs/design.md](docs/design.md) for assumptions, scale and data issues.
 
 ## Limitations
-- The Python tests cover the reference rules, not the SQL. The SQL needs a run on Snowflake.
+- The Python tests cover the reference rules, not the SQL. The SQL was run manually on a Snowflake trial, including the move and reject demo in 07.
 - Country tables are fully rewritten each run. Next: Streams and Tasks to update only changed members.
 - Staging finds new files by scanning RAW; a Stream on RAW would avoid that.
 - Run one pipeline instance at a time.
@@ -27,4 +27,4 @@ See [docs/design.md](docs/design.md) for assumptions, scale and data issues.
 - Only the pipe-delimited layout is loaded, not the per-country CSV/XLSX files.
 
 ## AI use
-Built with Claude (Anthropic): design, code and tests were AI-generated, then reviewed by the author.
+Built with Claude (Anthropic): design, code and tests were AI-generated, then run on Snowflake by the author.
